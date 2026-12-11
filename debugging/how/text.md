@@ -101,7 +101,7 @@ A 500-line configuration file makes the app crash at startup. Halving gets nowhe
 * **Prefer recently changed code to long-stable code, your code to library code, and library code to the compiler or the operating system.** This is a starting bias rather than a rule %%(i.e., it is possible for the bug to be in the library code or even the OS, although less likely)%%.
 * **Turn the chosen origin into a prediction before you check it.** State what you would observe if it is guilty and what you would observe if it is innocent. This makes your debugging more systematic and helps you narrow down the candidates faster.
 
-##### {{ show_traffic_name('I', 'isolate') }}
+##### {{ show_traffic_name('I', 'solate') }}
 
 **Isolating means running one check, discarding the part of the search space it rules out, and repeating** until you find what needs to be fixed.
 
