@@ -62,23 +62,27 @@ Think of the various scenarios (aka {{ show_term("stages") }} your target user i
 
 **Together, the scenarios form a {{ show_term("user journey") }}: a chronological narrative of a persona's interaction with the product.** A user journey helps you discover needs that are easy to miss when thinking only about individual features. Use it to find user stories; it does not replace them.
 
+
+<pic eager src="{{baseUrl}}/specifyingRequirements/userStories/usage/images/userJourney.svg" width="663" />
+<p/>
+
 <blockquote>
 
-**A. First use:**
+**Stage: first use**
 1. Jean gets to know about ProductX. She downloads it and launches it to check out what it can do.
 1. To help Jean learn the app capabilities, the app greets Jean with a ...
 1. After playing around with the product for a bit, Jean wants to start using it for real.
 1. ...
 
-**B. Second use:** (Jean is still a beginner)
+**Stage: second use** (Jean is still a beginner)
 1. Jean launches ProductX. She wants to find ...
 1. ...
 
-**C. 10th use:** (Jean is a little bit familiar with the app)
+**Stage: 10th use** (Jean is a little bit familiar with the app)
 1. ...
 
 
-**D. 100th use:** (Jean is an expert user)
+**Stage: 100th use** (Jean is an expert user)
 1. Jean launches the app and does ... and ... followed by ... as usual.
 1. Jean feels some of the data in the app is no longer needed. She wants to get rid of it to reduce clutter.
 1.
